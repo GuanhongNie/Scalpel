@@ -3,6 +3,7 @@
 
 #include <QDir>
 #include <QFile>
+#include <QCryptographicHash>
 #include <QMessageBox>
 #include "DebugMessage.h"
 #include "DBManager.h"
@@ -34,7 +35,11 @@ void Login::onLoginClicked()
         return;
     }
 
-    if(DBManager::instance().verifyUser(user, pass))
+    DBManager::UserInfo userInfo;
+    userInfo.username = user;
+    userInfo.passwordHash = QString(QCryptographicHash::hash(pass.toUtf8(), QCryptographicHash::Sha256).toHex());
+
+    if(DBManager::instance().verifyUser(userInfo))
     {
         MainWindow* mainWindow = new MainWindow();
         mainWindow->setAttribute(Qt::WA_DeleteOnClose);

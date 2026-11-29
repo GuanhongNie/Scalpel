@@ -1,5 +1,6 @@
 #include "ProcedureAdmin.h"
 #include "ui_ProcedureAdmin.h"
+#include "GlobalDefines.h"
 
 #include <QMessageBox>
 
@@ -8,6 +9,13 @@ ProcedureAdmin::ProcedureAdmin(QWidget *parent)
     , ui(new Ui::ProcedureAdmin)
 {
     ui->setupUi(this);
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_PREPARATION));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_HEAT_PREPROCESSING));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_ENZYME_PREPROCESSING));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_ISH_DENATURATION_HYBRIDIZATION));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_IHC_STAINING));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_ISH_STAINING));
+    ui->comboBoxProcedureType->addItem(QString::fromUtf8(PT_TSA_FLUORESCENCE_STAINING));
     setWindowTitle("Procedure Detail");
 
     connect(ui->pushButtonOK, &QPushButton::clicked, this, &ProcedureAdmin::onOkClicked);

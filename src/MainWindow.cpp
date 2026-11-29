@@ -134,13 +134,7 @@ MainWindow::MainWindow(QWidget *parent)
 
     m_pReagentManager = new ReagentManager(ui->centralwidget);
     m_pReagentManager->hide();
-    m_pReagentManager->setAttribute(Qt::WA_StyledBackground, true);
-    m_pReagentManager->setAutoFillBackground(true);
     m_pReagentManager->resize(200, 120);
-
-    QPalette reagentManagerPalette = m_pReagentManager->palette();
-    reagentManagerPalette.setColor(QPalette::Window, Qt::darkRed);
-    m_pReagentManager->setPalette(reagentManagerPalette);
 
     connect(ui->btnReagentManager, &QPushButton::clicked, this, [this]() {
         showPopup(m_pReagentManager);

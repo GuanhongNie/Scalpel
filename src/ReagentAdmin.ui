@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ReagentAdmin</class>
+ <widget class="QDialog" name="ReagentAdmin">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>553</width>
+    <height>706</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>ReagentAdmin</string>
+  </property>
+  <widget class="QWidget" name="gridLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>5</y>
+     <width>263</width>
+     <height>342</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout" columnstretch="0,0">
+    <item row="1" column="0">
+     <widget class="QLabel" name="lblName">
+      <property name="text">
+       <string>*名称:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="1">
+     <widget class="QComboBox" name="cbbType"/>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="lblCatalogNumber">
+      <property name="text">
+       <string>*目录号:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="lblAbbreviation">
+      <property name="text">
+       <string>*缩略名:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="edtName"/>
+    </item>
+    <item row="8" column="0">
+     <widget class="QLabel" name="lblManufactureData">
+      <property name="text">
+       <string>生产日期:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="lblCommonName">
+      <property name="text">
+       <string>通用名:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="edtCatalogNumber"/>
+    </item>
+    <item row="9" column="0">
+     <widget class="QLabel" name="lblExpiryDate">
+      <property name="text">
+       <string>有效期:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="0">
+     <widget class="QLabel" name="lblSupplier">
+      <property name="text">
+       <string>供应商:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="1">
+     <widget class="QLineEdit" name="edtSupplier"/>
+    </item>
+    <item row="7" column="0">
+     <widget class="QLabel" name="lblLotNumber">
+      <property name="text">
+       <string>批号:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="edtAbbreviation"/>
+    </item>
+    <item row="7" column="1">
+     <widget class="QLineEdit" name="edtLotNumber"/>
+    </item>
+    <item row="4" column="0">
+     <widget class="QLabel" name="lblType">
+      <property name="text">
+       <string>*类型:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QLineEdit" name="edtCommonName"/>
+    </item>
+    <item row="6" column="1">
+     <widget class="QComboBox" name="cbbStaining"/>
+    </item>
+    <item row="6" column="0">
+     <widget class="QLabel" name="lblStaining">
+      <property name="text">
+       <string>*单/双染:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="8" column="1">
+     <widget class="QDateEdit" name="datManufactureDate"/>
+    </item>
+    <item row="9" column="1">
+     <widget class="QDateEdit" name="datExpiryDate"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QTabWidget" name="tabStaining">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>361</y>
+     <width>473</width>
+     <height>153</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="tabSingle">
+    <attribute name="title">
+     <string>单染</string>
+    </attribute>
+    <widget class="QWidget" name="gridLayoutWidget_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>461</width>
+       <height>125</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2" columnstretch="0,0">
+      <item row="1" column="0">
+       <widget class="QLabel" name="lblDefaultHIERProcedureSingle">
+        <property name="text">
+         <string>默认热抗原修复(HIER)程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="lblDefaultStainingProcedureSingle">
+        <property name="text">
+         <string>默认染色程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="lblDefaultEnzymeProcedureSingle">
+        <property name="text">
+         <string>默认酶修复程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="cbbDefaultStainingProcedureSingle"/>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="cbbDefaultHIERProcedureSingle"/>
+      </item>
+      <item row="2" column="1">
+       <widget class="QComboBox" name="cbbDefaultEnzymeProcedureSingle"/>
+      </item>
+     </layout>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tabFirst">
+    <attribute name="title">
+     <string>第一次</string>
+    </attribute>
+    <widget class="QWidget" name="gridLayoutWidget_4">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>461</width>
+       <height>125</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_4" columnstretch="0,0">
+      <item row="1" column="0">
+       <widget class="QLabel" name="llbDefaultHIERProcedureFirst">
+        <property name="text">
+         <string>默认热抗原修复(HIER)程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="lblDefaultStainingProcedureFirst">
+        <property name="text">
+         <string>默认染色程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="lblDefaultEnzymeProcedureFirst">
+        <property name="text">
+         <string>默认酶修复程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="cbbDefaultStainingProcedureFirst"/>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="cbbDefaultHIERProcedureFirst"/>
+      </item>
+      <item row="2" column="1">
+       <widget class="QComboBox" name="cbbDefaultEnzymeProcedureFirst"/>
+      </item>
+     </layout>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tabSecond">
+    <attribute name="title">
+     <string>第二次</string>
+    </attribute>
+    <widget class="QWidget" name="gridLayoutWidget_3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>461</width>
+       <height>125</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_6" columnstretch="0,0">
+      <item row="1" column="0">
+       <widget class="QLabel" name="lblDefaultHIERProcedureSecond">
+        <property name="text">
+         <string>默认热抗原修复(HIER)程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="lblDefaultStainingProcedureSecond">
+        <property name="text">
+         <string>默认染色程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="lblDefaultEnzymeProcedureSecond">
+        <property name="text">
+         <string>默认酶修复程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="cbbDefaultStainingProcedureSecond"/>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="cbbDefaultHIERProcedureSecond"/>
+      </item>
+      <item row="2" column="1">
+       <widget class="QComboBox" name="cbbDefaultEnzymeProcedureSecond"/>
+      </item>
+     </layout>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tabDouble">
+    <attribute name="title">
+     <string>并行双染</string>
+    </attribute>
+    <widget class="QWidget" name="gridLayoutWidget_6">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>461</width>
+       <height>125</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_7" columnstretch="0,0">
+      <item row="1" column="0">
+       <widget class="QLabel" name="lblDefaultHIERProcedureDouble">
+        <property name="text">
+         <string>默认热抗原修复(HIER)程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="lblDefaultStainingProcedureDouble">
+        <property name="text">
+         <string>默认染色程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="lblDefaultEnzymeProcedureDouble">
+        <property name="text">
+         <string>默认酶修复程序:</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="cbbDefaultStainingProcedureDouble"/>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="cbbDefaultHIERProcedureDouble"/>
+      </item>
+      <item row="2" column="1">
+       <widget class="QComboBox" name="cbbDefaultEnzymeProcedureDouble"/>
+      </item>
+     </layout>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="gridLayoutWidget_5">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>523</y>
+     <width>473</width>
+     <height>82</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_5" columnstretch="0,0">
+    <item row="0" column="1">
+     <widget class="QComboBox" name="cbbWashingSolution"/>
+    </item>
+    <item row="1" column="1">
+     <widget class="QComboBox" name="cbbBottleSize"/>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="lblWashingSolution">
+      <property name="text">
+       <string>洗针大用量溶液:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="lblBottleSize">
+      <property name="text">
+       <string>瓶规格(mL):</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QWidget" name="horizontalLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>617</y>
+     <width>220</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QCheckBox" name="cbxToxic">
+      <property name="text">
+       <string>有毒</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="cbxFirstChoice">
+      <property name="text">
+       <string>首选</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QPushButton" name="btnSave">
+   <property name="geometry">
+    <rect>
+     <x>279</x>
+     <y>660</y>
+     <width>82</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>保存</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnCancel">
+   <property name="geometry">
+    <rect>
+     <x>187</x>
+     <y>660</y>
+     <width>82</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>取消</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

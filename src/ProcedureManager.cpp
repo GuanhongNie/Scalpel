@@ -203,11 +203,7 @@ void ProcedureManager::onAddProcedure()
     if (dialog.exec() == QDialog::Accepted)
     {
         procedure = dialog.procedure();
-        if (!DBManager::instance().addProcedure(
-                procedure.strName,
-                procedure.strType,
-                procedure.iStepNumber,
-                procedure.bFirstChoice))
+        if (!DBManager::instance().addProcedure(procedure))
         {
             QMessageBox::critical(this, "新建程序", "保存程序到数据库失败。程序名称可能已存在。");
             return;

@@ -15,5 +15,10 @@ public:
     ~ReagentManager() override;
 
 private:
+    bool eventFilter(QObject *watched, QEvent *event) override;
+    void onAddReagent();
+    void updateTableColumns();
+    void updateTableRows();
+
     Ui::ReagentManager *ui;
 };

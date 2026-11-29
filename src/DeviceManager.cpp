@@ -110,7 +110,13 @@ void DeviceManager::onAddDevice()
     if (dialog.exec() == QDialog::Accepted)
     {
         const Device device = dialog.device();
-        if (!DBManager::instance().addDevice(device.strDeviceName, device.strDeviceIP, device.strDevicePort, device.bEnabled))
+        const DBManager::DeviceInfo deviceInfo{
+            device.strDeviceName,
+            device.strDeviceIP,
+            device.strDevicePort,
+            device.bEnabled
+        };
+        if (!DBManager::instance().addDevice(deviceInfo))
         {
             QMessageBox::critical(this, "新建设备", "保存设备到数据库失败。设备名称可能已存在。");
             return;
